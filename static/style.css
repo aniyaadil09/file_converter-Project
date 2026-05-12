@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80")
+no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+/* Dark cinematic overlay */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.92),
+        rgba(30,0,0,0.75)
+    );
+
+    z-index: 0;
+}
+
+/* ===== LARGE GLASS BOX ===== */
+.container {
+    position: relative;
+    z-index: 1;
+
+    width: 600px;
+    padding: 55px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,0,0,0.25);
+
+    box-shadow: 0 0 50px rgba(255,0,0,0.15);
+
+    text-align: center;
+    color: white;
+
+    transition: 0.4s;
+}
+
+/* hover glow */
+.container:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 70px rgba(255,0,0,0.35);
+}
+
+/* title */
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* inputs */
+input[type="file"],
+select {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+
+    border-radius: 10px;
+    border: none;
+    outline: none;
+
+    background: rgba(255,255,255,0.10);
+    color: white;
+}
+
+/* dropdown fix */
+select option {
+    color: black;
+}
+
+/* ===== BUTTON BLACK + RED ===== */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+
+    background: black;
+    border: 2px solid red;
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* hover effect */
+button:hover {
+    background: red;
+    color: black;
+
+    box-shadow: 0 0 25px red;
+    transform: scale(1.06);
+}
+
+/* footer */
+.footer {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #bbb;
+}
+.custom-select {
+    position: relative;
+    width: 100%;
+}
+
+.select-box {
+    padding: 15px;
+    background: black;
+    border: 2px solid red;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.options {
+    display: none;
+    position: absolute;
+    width: 100%;
+    background: black;
+    border: 1px solid red;
+    border-radius: 10px;
+    margin-top: 5px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.options div {
+    padding: 12px;
+    color: red;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 🔥 HOVER EFFECT */
+.options div:hover {
+    background: red;
+    color: black;
+}

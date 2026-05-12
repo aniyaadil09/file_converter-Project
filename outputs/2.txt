@@ -1,0 +1,30 @@
+Computer Networks Lab Assignment
+Q1: What are routers and switches? Why we use them?
+Router: A router connects different networks and forwards data using IP addresses.
+Use: Connect networks, provide internet, route data.
+Switch: A switch connects devices in the same network using MAC addresses.
+Use: Connect PCs, share data, improve efficiency.
+Q2: Routers and switches in Packet Tracer
+Packet Tracer contains multiple routers (1841, 1941, 2911, etc.) and switches (2950, 2960, etc.).
+They are used to simulate real-world networks with different sizes and features.
+Q3: End devices and Intermediate devices
+End Devices: PC, Laptop, Printer – used to send/receive data.
+Intermediate Devices: Router, Switch – used to manage and forward data.
+Q4: IP Address (Static vs Dynamic)
+An IP address uniquely identifies a device on a network.
+Static IP: Fixed, used for servers and printers.
+Dynamic IP: Changes automatically, used for normal users.
+Q5: IPv4 vs IPv6
+IPv4 is 32-bit (e.g., 192.168.1.1). IPv6 is 128-bit (e.g., 2001:db8::1).
+IPv6 provides a much larger address space than IPv4.
+Q6: Subnet Mask
+A subnet mask divides an IP address into network and host parts (e.g., 255.255.255.0).
+Q7: Why 2911 router?
+Used for medium networks, supports multiple interfaces, and is easy to configure.
+Q8: Why 2950T / 2960 switch?
+Simple, reliable, and suitable for LAN networks and lab practice.
+Q9: Network Design
+1 Router, 2 Switches, and each switch connected to 10 PCs.
+Router
+Switch 1 Switch 2
+10 PCs 10 PCs

@@ -1,0 +1,41 @@
+Name: Sadeen Batool
+Roll num: 006(BSAI_4A)
+
+Text Summarizer Project using NLP and Flask
+
+1. Introduction
+Text summarization is a technique in Natural Language Processing (NLP) that reduces a large amount of text into a shorter version while preserving its key meaning. This project focuses on building a web-based application using Flask that summarizes user-provided text automatically.
+
+2. Objectives
+The main objectives of this project are to develop a web application for text summarization, apply NLP techniques to extract important information, and provide users with quick and meaningful summaries.
+
+3. Technologies Used
+The project uses Python as the programming language, Flask as the web framework, and NLP libraries such as NLTK or spaCy. HTML and CSS are used for designing the user interface.
+
+4. Types of Text Summarization
+There are two main types:
+- Extractive Summarization: Selects important sentences from the original text.
+- Abstractive Summarization: Generates new sentences similar to human writing.
+This project uses extractive summarization.
+
+5. System Architecture
+The system follows a simple flow:
+User Input → Flask Backend → NLP Processing → Summary Output → Display on Webpage
+
+6. Working of the Project
+The user enters text into the application. The Flask server processes the input and applies NLP techniques such as tokenization, stopword removal, and sentence scoring. The most important sentences are selected and displayed as a summary.
+
+7. Features
+The application is simple, user-friendly, and fast. It can process large text and does not require external APIs.
+
+8. Advantages
+It saves time, helps in quick understanding of long documents, and is useful for students and researchers.
+
+9. Limitations
+The extractive approach may not fully understand context and may miss deeper meanings. It also works mainly for English text.
+
+10. Future Enhancements
+Future improvements include using advanced models like BERT, supporting multiple languages, improving the interface, and adding file upload features.
+
+11. Conclusion
+This project demonstrates how NLP can be combined with Flask to create a practical and useful application. It highlights the importance of text summarization in modern applications.
